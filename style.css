@@ -141,3 +141,31 @@ li:before{width:30px;height:30px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 @media(forced-colors:active){h1 span{color:CanvasText}.selector [aria-pressed=true]{outline:2px solid Highlight}}
+
+/* Present the three standalone dialogs at their native proportions. */
+.tour{container-type:inline-size}
+@media(min-width:900px){.tour{max-width:clamp(670px,calc(150svh - 265px),1000px)}}
+.screen:has(#shot[src="Studio.png"]){--panel:84%;--caption:"Prism Files  ·  Studio"}
+.screen:has(#shot[src="Storage.png"]){--panel:87%;--caption:"Prism Files  ·  Storage visualizer"}
+.screen:has(#shot[src="Tools.png"]){--panel:81%;--caption:"Prism Files  ·  Tools"}
+.screen:has(#shot:is([src="Studio.png"],[src="Storage.png"],[src="Tools.png"])){
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  aspect-ratio:1240/820;isolation:isolate;background:#161621;
+}
+.screen:has(#shot:is([src="Studio.png"],[src="Storage.png"],[src="Tools.png"]))::before{
+  content:"";position:absolute;inset:0;z-index:-1;background:center/cover no-repeat url("Dark.png");
+  filter:blur(.28cqw) brightness(.68);transform:scale(1.012);
+}
+.screen:has(#shot:is([src="Studio.png"],[src="Storage.png"],[src="Tools.png"]))::after{
+  content:var(--caption);order:-1;box-sizing:border-box;width:var(--panel);flex:none;
+  padding-left:3.6cqw;text-align:left;color:#37394b;font:500 1.16cqw/3.5cqw "Segoe UI",sans-serif;
+  border-radius:1.05cqw 1.05cqw 0 0;border-bottom:1px solid #e3e5f1;
+  background:url("prism.svg") 1.05cqw center/1.78cqw auto no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='24' viewBox='0 0 120 24'%3E%3Cpath d='M5 12h11M54 7h10v10H54zM102 7l10 10m0-10-10 10' fill='none' stroke='%2340445a' stroke-width='1.2'/%3E%3C/svg%3E") right 1cqw center/11.5cqw auto no-repeat,#f2f3fa;
+}
+.screen #shot:is([src="Studio.png"],[src="Storage.png"],[src="Tools.png"]){
+  flex:none;width:var(--panel,100%);height:auto;aspect-ratio:auto;background:white;
+  border-radius:0 0 1.05cqw 1.05cqw;box-shadow:0 1.3cqw 3cqw #0008;
+}
+.screen span{right:1.2cqw;bottom:1.2cqw;width:clamp(22px,4.6cqw,42px);height:clamp(22px,4.6cqw,42px);padding:0;border-radius:1.15cqw}
+.screen span svg{width:53%;height:53%}
