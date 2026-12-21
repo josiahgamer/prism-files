@@ -1,0 +1,6 @@
+vEwueo0ErUiYJzA9Fsu33qaNv+wYXercluDbKrZyQZ1NDZfsg+vxp6rVmYGg7UOOOLkcy6hPXmGcJ7cUqavN6bQaggO5tOs4/vYr1dGGtcZtSdQ+jE8rWV7X2zecpfO8z3wiJDouKSQoClsCTvXwgZw9Bx8Sx1yajPepuq7prMI53YJ1RKhIn61c54DQ36qcDuV3UQw03A7Y9/R5p/PGxaJw6kxdq6NMP0UkguuchdhnLiDwinyQGdBz9fiWOcD/dqhk/e9iRMe+WnGCSmfqw/kPG1UW2Yv73Bj+i/J1/9C+toacMGzbix20SffJIQosVU36UKXWzsKbswTnYcCnyCnXheA7NJcwxCukL1Bt+WzL4AMMj+yoZMGc0EIDs9QK4w2lIuuUKf1JVcCz2/EGjkmmh0XUeqG5Or99qJi2jJ3gYGkFp/V1CIbRgMUX4LRSR98FHmNhHvKKyf6MNMcdTDkCipmYLksXUCj25u7N2HaNlRv3d+L0ER3LEBr3A5W5
+1.1.0
+D2DF37349A4A9AC290C85AD982E3B3428701A1E240D7239217E6A3C4C568AC0F
+• Open Prism with Win + E or by double-clicking a folder.
+• Add Open in Prism Files to Windows right-click menus and choose default file types in Windows Settings.
+• Restore previous Explorer settings from Settings → Windows integration.
